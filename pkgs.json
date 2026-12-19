@@ -11,28 +11,7 @@
                 "path": "/home/penguin/.claude.json",
                 "type": "file"
             }
-        },
-        "extra_run_args": [
-            {
-                "args": [
-                    "--security-opt",
-                    "no-new-privileges",
-                    "--cap-drop=ALL",
-                    "--cap-add=CHOWN",
-                    "--cap-add=DAC_OVERRIDE",
-                    "--cap-add=SETUID",
-                    "--cap-add=SETGID"
-                ],
-                "description": "Tightens the container beyond the default: drops every Linux capability except the four the entrypoint needs to remap the penguin user to your UID/GID and drop privileges, and blocks privilege escalation. This strengthens isolation rather than weakening it"
-            },
-            {
-                "args": [
-                    "--pids-limit=4092",
-                    "--memory=4g"
-                ],
-                "description": "Caps runaway extensions or language servers at 4GB of RAM and 4092 processes so they cannot exhaust your machine"
-            }
-        ]
+        }
     },
     "vs-code": {
         "container": "ghcr.io/alessandroruggiero/dp-custom-ale/code:main",
@@ -46,28 +25,7 @@
                 "path": "/home/penguin/.claude.json",
                 "type": "file"
             }
-        },
-        "extra_run_args": [
-            {
-                "args": [
-                    "--security-opt",
-                    "no-new-privileges",
-                    "--cap-drop=ALL",
-                    "--cap-add=CHOWN",
-                    "--cap-add=DAC_OVERRIDE",
-                    "--cap-add=SETUID",
-                    "--cap-add=SETGID"
-                ],
-                "description": "Tightens the container beyond the default: drops every Linux capability except the four the entrypoint needs to remap the penguin user to your UID/GID and drop privileges, and blocks privilege escalation. This strengthens isolation rather than weakening it"
-            },
-            {
-                "args": [
-                    "--pids-limit=4092",
-                    "--memory=8g"
-                ],
-                "description": "Caps runaway extensions or language servers at 8GB of RAM and 4092 processes so they cannot exhaust your machine"
-            }
-        ]
+        }
     },
     "claude": {
         "container": "ghcr.io/alessandroruggiero/dp-custom-ale/claude:main",
@@ -91,27 +49,6 @@
                 "path": "/home/penguin/.claude.json",
                 "type": "file"
             }
-        },
-        "extra_run_args": [
-            {
-                "args": [
-                    "--security-opt",
-                    "no-new-privileges",
-                    "--cap-drop=ALL",
-                    "--cap-add=CHOWN",
-                    "--cap-add=DAC_OVERRIDE",
-                    "--cap-add=SETUID",
-                    "--cap-add=SETGID"
-                ],
-                "description": "Tightens the container beyond the default: drops every Linux capability except the four the entrypoint needs to remap the penguin user to your UID/GID and drop privileges, and blocks privilege escalation. This strengthens isolation rather than weakening it"
-            },
-            {
-                "args": [
-                    "--pids-limit=4092",
-                    "--memory=4g"
-                ],
-                "description": "Caps the app and the Claude Code sessions it runs at 4GB of RAM and 4092 processes so they cannot exhaust your machine"
-            }
-        ]
+        }
     }
 }
